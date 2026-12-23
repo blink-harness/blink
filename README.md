@@ -1,148 +1,200 @@
 <div align="center">
 
+<br>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/blink-logo-white.svg">
-  <img src="assets/blink-logo.svg" alt="Blink" width="120">
+  <img src="assets/blink-logo.svg" alt="Blink" width="112">
 </picture>
 
 # Blink
 
-**AI for everyone, on your own Mac.**
+### Private AI for everyone, on your own Mac.
 
-Private. No account. No subscription. Works without the internet.
+No account. No subscription. No internet needed after the install.
 
-[Install](#install) · [Our goal](#our-goal) · [Features](#features) · [The model](#the-model) · [Privacy](#privacy) · [Questions](#questions)
+<img alt="macOS 13.3 or newer" src="https://img.shields.io/badge/macOS-13.3_or_newer-0b0b0b?style=flat-square&labelColor=555555"> <img alt="Model Blink 1.1" src="https://img.shields.io/badge/Model-Blink_1.1-0b0b0b?style=flat-square&labelColor=555555"> <img alt="Runs on your Mac" src="https://img.shields.io/badge/Runs-on_your_Mac-0b0b0b?style=flat-square&labelColor=555555"> <img alt="Price Free" src="https://img.shields.io/badge/Price-Free-0b0b0b?style=flat-square&labelColor=555555">
 
-</div>
+**[Install](#install)** &nbsp;·&nbsp; **[Our goal](#our-goal)** &nbsp;·&nbsp; **[Features](#features)** &nbsp;·&nbsp; **[Model](#the-model)** &nbsp;·&nbsp; **[Privacy](#privacy)** &nbsp;·&nbsp; **[Help](#help)**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/page-dark.png">
-  <img src="assets/page.png" alt="Blink builds a web page and shows it beside the chat">
+  <img src="assets/page.png" alt="Blink makes a website for a bakery and shows it beside the chat">
 </picture>
+
+</div>
 
 ## Install
 
-Open Terminal, paste this line and press Enter:
+Open **Terminal**, paste this line and press Enter:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/blink-harness/blink/main/install.sh | bash
 ```
 
-It downloads the app, its engine and its model (about 2 GB), puts Blink on your Desktop and opens it. It asks for no password and needs no other software.
+That is all. It downloads the app and its model (about 2 GB), puts Blink on your Desktop and opens it. It asks for no password and needs no other software.
 
-| You need | |
-|---|---|
-| **Mac** | An Apple chip (M1 or newer) is best. Intel Macs work, but slowly |
-| **macOS** | 13.3 or newer |
-| **Memory** | 8 GB or more |
-| **Free space** | 5 GB |
+| Mac | macOS | Memory | Free space |
+|:--|:--|:--|:--|
+| Apple chip (M1 or newer) recommended. Intel works, but slowly | 13.3 or newer | 8 GB or more | 5 GB |
 
 ## Our goal
 
-**Good AI should belong to everyone.** Not only to people who can pay every month, have a fast connection, or are willing to send their private thoughts to someone else's computer.
+> **Good AI should belong to everyone.**
 
-So we are working to build the **smallest, fastest and smartest AI models for all**:
+It should not depend on a monthly payment, a fast connection, or sending your private thoughts to someone else's computer. We are working to build the smallest, fastest and smartest AI models for all.
 
-- **Smallest**, so that they fit on the computer you already have.
-- **Fastest**, so that an answer starts right away, with no server in between.
-- **Smartest**, so that a small model can do real work: write, code, search, build and plan.
+| Smallest | Fastest | Smartest |
+|:--|:--|:--|
+| Fits on the computer you already have. | Starts to answer right away, with no server in between. | Does real work: write, code, search, build and plan. |
 
-A small model alone is not enough. That is why Blink is two things made for each other: a compact model, and an app around it that gives it tools, checks its work and helps it fix mistakes. We are at the beginning, and every version should move all three forward.
+A small model can do more with the right help. So Blink is two things made for each other: a compact model, and an app that gives it tools, checks its work and helps it fix mistakes. This is the beginning, and we want every version to move all three forward.
 
 ## Features
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/start-dark.png">
+  <img src="assets/start.png" alt="The start page of Blink">
+</picture>
+
+</div>
+
 ### Chat
-- **Think when it matters.** Quick answers for simple questions, and longer thinking for hard ones with models that support it.
-- **Arabic and English**, with a full right-to-left interface. Replies follow the language you write in.
-- **Voice.** Speak to Blink, and let it read answers aloud with the voices on your Mac.
-- **Memory.** Say "remember that…" and Blink keeps it for later chats. You can edit or delete everything it knows.
-- **Earlier chats.** Ask "what did we say about…" and Blink searches your past chats.
-- **Private chats** that are deleted when you leave them.
-- **Edit and branch.** Change a message to get a new version; the old one stays.
+
+A calm place to think, write and ask, in English or Arabic.
+
+| | |
+|:--|:--|
+| **Quick or deep** | Short answers right away, and longer thinking for hard questions with models that support it. |
+| **English and Arabic** | A full interface in both, including right to left. Replies follow the language you write in. |
+| **Voice** | Speak to Blink, and let it read answers aloud with the voices on your Mac. |
+| **Memory** | Say "remember that…" and Blink keeps it for later. You can edit or delete everything it knows. |
+| **Past chats** | Ask "what did we say about…" and Blink searches your earlier chats. |
+| **Private chats** | Deleted when you leave them. |
+| **Versions** | Edit a message to try again. The old version stays. |
 
 ### Build
-- **Websites.** Describe a page and watch it appear beside the chat, in one of four clean designs: Pure, Onyx, Mono and Sand. Point at any part to change it, or edit the code yourself.
-- **Small apps, charts, drawings and diagrams**, kept in your Library with all their versions.
-- **Preview** at phone, tablet and computer size, with a button that asks Blink to fix a page that has an error.
 
-### Work with your files
-- **Documents.** Add PDF, Word and text files and ask about them. Answers name the file and page they came from.
-- **Folders.** Choose a folder and Blink can read, change and run things in it. It shows you each change and command first, and file changes can be undone.
-- **Plan first.** Blink looks around and writes a plan, and changes nothing until you say so.
-- **Self-checking.** After file work, Blink compares the result with your request and repairs what it finds broken.
-- **Terminal** under the chat, with Blink there to explain and fix failed commands.
+Describe it, and watch it appear beside the chat.
 
-### Go further
-- **Web search and reading**, with links to the sources.
-- **Its own browser.** Blink can open sites, click and fill in forms while you watch. It is separate from yours, and Blink never types your passwords or card numbers.
-- **Its own computer.** A small Linux machine inside your Mac, where Blink can run code and make files without touching yours. It is an optional download for Macs with an Apple chip.
+| | |
+|:--|:--|
+| **Websites** | Pages in four clean designs: Pure, Onyx, Mono and Sand. Point at any part to change it, or edit the code. |
+| **Small apps and visuals** | Tools, charts, drawings and diagrams, kept in your Library with every version. |
+| **Live preview** | See pages at phone, tablet and computer size. When a page has an error, one button asks Blink to fix it. |
 
-### Let it run by itself
-- **Scheduled tasks.** "Every morning at 8:30, sum up the files in my reports folder."
-- **Agents.** Describe a job in plain words and Blink builds it as steps on a canvas: search, read, think, write a file, tell you. Change any step by hand.
-- **Recipes.** Save requests you use often, with blanks to fill in.
+### Work with files
 
-Tasks and agents run while Blink is open.
+Blink shows you each change first. You decide.
+
+| | |
+|:--|:--|
+| **Documents** | Add PDF, Word and text files and ask about them. Answers name the file and page they came from. |
+| **Folders** | Let Blink read, change and run things in a folder you choose. File changes can be undone. |
+| **Plan first** | Blink looks around and writes a plan. Nothing changes until you say so. |
+| **Self-checking** | After file work, Blink compares the result with your request and tries to repair what is broken. |
+| **Terminal** | Built in under the chat, with help to explain and fix failed commands. |
+
+### Tools
+
+More than a chat window.
+
+| | |
+|:--|:--|
+| **Web search** | Finds and reads pages, and links to its sources. |
+| **Its own browser** | Opens sites, clicks and fills in forms while you watch. Separate from yours, and it never types passwords or card numbers. |
+| **Its own computer** | A small Linux machine inside your Mac where Blink runs code without touching your files. Optional download, for Apple chips. |
+| **Connections** | Use tools from other programs through MCP, and let other apps on your Mac use the model through a local API in the OpenAI format. |
+
+### Automate
+
+Blink does these while it is open.
+
+| | |
+|:--|:--|
+| **Scheduled tasks** | "Every morning at 8:30, sum up the files in my reports folder." |
+| **Agents** | Describe a job in plain words. Blink builds it as steps on a canvas, and you can change every step. |
+| **Recipes** | Save requests you use often, with blanks to fill in. |
 
 ### Make it yours
-- **Skills and assistants.** A library of 504 free, open source skills and 482 assistants, added with one click. You can also write your own.
-- **Your own models.** Put any GGUF model file in Blink's models folder and pick it from the menu.
-- **Abliteration.** Blink can test whether a model refuses requests and make a small add-on that changes this. The original model stays as it was.
-- **Search by meaning.** An optional download that finds passages saying the same thing in other words, or in another language.
-- **Pictures and scans**, with models that can see. The Blink 1.1 model in this install reads text only.
-- **Connections.** Use tools from other programs through MCP, and let other apps on your Mac use Blink's model through a local API in the OpenAI format.
-- **Check-up.** Seven small jobs with known answers show how well a model works on your Mac.
 
-### Stays up to date
-Blink looks for a new version when it starts, downloads it in the background and uses it the next time you open it. New models are large, so it asks you first.
+Open to other models, skills and ideas.
+
+| | |
+|:--|:--|
+| **Skills and assistants** | 504 skills and 482 assistants from open source, added with one click. You can also write your own. |
+| **Your own models** | Put any GGUF model file in the models folder and pick it from the menu. |
+| **Search by meaning** | Finds passages that say the same thing in other words or another language. Optional download. |
+| **Pictures and scans** | With models that can see. Blink 1.1 reads text only. |
+| **Abliteration** | Tests whether a model refuses requests, and can make a small add-on that changes this. The original stays as it was. |
+| **Check-up** | Seven small jobs with known answers show how well a model works on your Mac. |
+| **Automatic updates** | New versions arrive in the background. Blink asks before it downloads a new model. |
 
 ## The model
 
-| | |
-|---|---|
-| **Name** | Blink 1.1 |
-| **Size** | 4 billion parameters, a 1.9 GB file |
-| **Speed** | About 25 tokens a second on a MacBook Air (M4, 16 GB) |
-| **Based on** | [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) by the Qwen team, Apache 2.0 |
-| **Runs with** | [llama.cpp](https://github.com/ggml-org/llama.cpp), on your Mac's own graphics chip |
+| Name | Size | Speed | Runs on |
+|:--|:--|:--|:--|
+| Blink 1.1 | 4 billion parameters, 1.9 GB | About 25 tokens a second on a MacBook Air (M4, 16 GB) | Your Mac's own graphics chip |
 
-Small models make mistakes. Check anything important, such as health, legal or money questions.
+> [!NOTE]
+> Small models make mistakes. Check anything important, such as health, legal or money questions.
 
 ## Privacy
 
-- **The AI runs on your Mac.** Your chats and files are not sent to us or to anyone else.
-- **No account, no tracking.**
-- **You can see every request.** Blink goes online only for things like web searches, pages, downloads and updates, and lists its requests in Settings → Privacy.
-- **Updates can be turned off.** Make an empty file named `no-updates` in `~/Blink/Blink Files`.
+- **It runs on your Mac.** Your chats and files are not sent to us or to anyone else's AI.
+- **No account and no tracking.** There is nothing to sign up for.
+- **You can see its requests.** Blink goes online for things like web searches, pages, downloads and updates, and lists them in Settings, under Privacy.
 
-## Questions
+## Help
 
 <details>
 <summary><b>Does it really work offline?</b></summary>
 <br>
+
 Yes. After the install you can turn Wi-Fi off and keep chatting. Web search, the browser and downloads need the internet.
+
 </details>
 
 <details>
 <summary><b>Where is everything kept?</b></summary>
 <br>
-In the <code>Blink</code> folder in your home folder: the app, the model, your chats and settings. The icon on the Desktop points to it.
+
+In the `Blink` folder in your home folder: the app, the model, your chats and your settings. The icon on the Desktop points to it.
+
 </details>
 
 <details>
-<summary><b>Something is broken. How do I repair it?</b></summary>
+<summary><b>How do I repair Blink?</b></summary>
 <br>
+
 Quit Blink and paste the install line again. Your chats and settings stay.
+
+</details>
+
+<details>
+<summary><b>How do I turn updates off?</b></summary>
+<br>
+
+Make an empty file named `no-updates` in `Blink/Blink Files` in your home folder.
+
 </details>
 
 <details>
 <summary><b>How do I remove Blink?</b></summary>
 <br>
-Quit Blink, then move the <code>Blink</code> folder in your home folder and the Desktop icon to the Trash. This also removes your chats.
+
+Quit Blink, then move the `Blink` folder in your home folder and the Desktop icon to the Trash. This also removes your chats.
+
 </details>
 
-## Thanks
+<br>
 
-Blink stands on the work of Qwen, llama.cpp, Cosmopolitan and redbean, smolvm, and many other open source projects. See [LICENSES.txt](LICENSES.txt).
+<div align="center">
 
-<div align="center"><br><b>Made for everyone.</b></div>
+**Made for everyone.**
+
+<sub>© 2026 Blink. Free to use. See <a href="LICENSE">LICENSE</a>.</sub>
+
+</div>

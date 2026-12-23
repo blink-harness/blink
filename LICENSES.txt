@@ -1,9 +1,0 @@
-Blink contains work by others:
-
-- The Blink model is a modified version of Qwen3.5-4B by the Qwen team (Alibaba Cloud),
-  Apache License 2.0: https://huggingface.co/Qwen/Qwen3.5-4B/blob/main/LICENSE
-- llama.cpp, MIT License: see LICENSE beside the engine in Blink Files/bin.
-- redbean and the APE loader (Cosmopolitan Libc), ISC License,
-  Copyright Justine Alexandra Roberts Tunney: https://github.com/jart/cosmopolitan
-- KaTeX, xterm.js, CodeMirror, PDF.js and Mermaid: their licences are inside bin/blink.com,
-  which is also a zip file, under www/vendor.

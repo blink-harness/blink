@@ -77,13 +77,29 @@ A calm place to think, write and ask, in English or Arabic.
 
 ### Build
 
-Describe it, and watch it appear beside the chat.
+Describe it in one sentence, and watch it appear beside the chat.
 
 | | |
 |:--|:--|
-| **Websites** | Pages in four clean designs: Pure, Onyx, Mono and Sand. Point at any part to change it, or edit the code. |
-| **Small apps and visuals** | Tools, charts, drawings and diagrams, kept in your Library with every version. |
-| **Live preview** | See pages at phone, tablet and computer size. When a page has an error, one button asks Blink to fix it. |
+| **Websites** | Whole sites as real projects, each with a design of its own and fitting photos. Blink checks them at computer and phone size and repairs what it finds. ¹ |
+| **Shops and bookings** | Add a cart, a booking form or a sign-in to a site. ¹ |
+| **Change by pointing** | Point at any part and say what should change, or edit the code yourself. Every version is kept. |
+| **From a picture** | Give Blink a screenshot or a sketch on paper, and it builds the page. ¹ |
+| **Small apps and games** | Calculators, trackers, quizzes and charts that run beside the chat, kept in your Library. |
+| **Apps to take along** | Small apps for a phone, a Mac or a browser, and Telegram bots. ¹ |
+| **3D** | Objects you can turn around, print in 3D or save as a film. |
+
+### Design
+
+Finished files, ready to send.
+
+| | |
+|:--|:--|
+| **Slides, documents and tables** | PowerPoint, Word, Excel and PDF, with charts and icons. Say what to change, and the rest stays as it is. ¹ |
+| **Invoices and letters** | Written from your details, with the sums worked out by the app. ¹ |
+| **Logos** | Several ideas to choose from, saved as real logo files. ¹ |
+| **Posters** | One design in five sizes, for print, posts, stories and screens. ¹ |
+| **Films** | Moving words, pictures and music, or a cut of your own clips, saved as a video. ¹ |
 
 ### Work with files
 
@@ -95,6 +111,7 @@ Blink shows you each change first. You decide.
 | **Folders** | Let Blink read, change and run things in a folder you choose. File changes can be undone. |
 | **Plan first** | Blink looks around and writes a plan. Nothing changes until you say so. |
 | **Self-checking** | After file work, Blink compares the result with your request and tries to repair what is broken. |
+| **Tidy up** | Rename, sort, find doubles, shrink pictures and join tables. You see the list first, and can undo it. |
 | **Terminal** | Built in under the chat, with help to explain and fix failed commands. |
 
 ### Tools
@@ -105,7 +122,10 @@ More than a chat window.
 |:--|:--|
 | **Web search** | Finds and reads pages, and links to its sources. |
 | **Its own browser** | Opens sites, clicks and fills in forms while you watch. Separate from yours, and it never types passwords or card numbers. |
-| **Its own computer** | A small Linux machine inside your Mac where Blink runs code without touching your files. Optional download, for Apple chips. |
+| **Its own computer** ¹ | A small Linux machine inside your Mac where Blink runs code and makes files, apart from your own files. |
+| **Your Mac apps** | Blink can work in apps such as Notes, Calendar or Mail, after you allow each one. It asks before it sends, pays or deletes. |
+| **Several Blinks at once** | A large question is split up, and each Blink works on one part at the same time. |
+| **Business lists** | "Find 100 cafes in Jeddah without a website." Blink makes an Excel list from an open map, with the public contacts it finds. ¹ |
 | **Connections** | Use tools from other programs through MCP, and let other apps on your Mac use the model through a local API in the OpenAI format. |
 
 ### Automate
@@ -127,10 +147,12 @@ Open to other models, skills and ideas.
 | **Skills and assistants** | 504 skills and 482 assistants from open source, added with one click. You can also write your own. |
 | **Your own models** | Put any GGUF model file in the models folder and pick it from the menu. |
 | **Search by meaning** | Finds passages that say the same thing in other words or another language. Optional download. |
-| **Pictures and scans** | With models that can see. Blink 1.1 reads text only. |
+| **Pictures and scans** | Blink sees what is in them. The part it needs (0.4 GB) downloads by itself after the first start. |
 | **Abliteration** | Tests whether a model refuses requests, and can make a small add-on that changes this. The original stays as it was. |
 | **Check-up** | Seven small jobs with known answers show how well a model works on your Mac. |
 | **Automatic updates** | New versions arrive in the background. Blink asks before it downloads a new model. |
+
+<sub>¹ Uses Blink's own computer, an optional extra download for Macs with an Apple chip. You set it up once in Settings, under Computer.</sub>
 
 ## The model
 

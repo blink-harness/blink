@@ -23,6 +23,14 @@ curl -fsSL https://raw.githubusercontent.com/blink-harness/blink/main/install.sh
 <td width="50%" valign="top"><a href="assets/clips/film.mp4"><img src="assets/clips/film.webp" alt="Films" width="100%"></a><br><b>Films</b><br><sub>Make a 15 second film for Low Tide, a bike shop by the sea. We rent bikes, fix them the same day and serve good coffee. Use these photos</sub></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="assets/clips/phoneapp.mp4"><img src="assets/clips/phoneapp.webp" alt="Phone app" width="100%"></a><br><b>Phone app</b><br><sub>Make a phone app for my plants. Show which ones need water today</sub></td>
+<td width="50%" valign="top"><a href="assets/clips/breakout.mp4"><img src="assets/clips/breakout.webp" alt="Games" width="100%"></a><br><b>Games</b><br><sub>Make a breakout game with 5 lives where some bricks need two hits</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="assets/clips/habit.mp4"><img src="assets/clips/habit.webp" alt="Habit tracker" width="100%"></a><br><b>Habit tracker</b><br><sub>Make a habit tracker with streaks and a week view</sub></td>
+<td width="50%" valign="top"><a href="assets/clips/timer.mp4"><img src="assets/clips/timer.webp" alt="Small app" width="100%"></a><br><b>Small app</b><br><sub>Make a focus timer with a big round clock</sub></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="assets/clips/poster.mp4"><img src="assets/clips/poster.webp" alt="Posters" width="100%"></a><br><b>Posters</b><br><sub>Poster for Blue Hour, live jazz at Cellar 12, Friday at 9 pm, free entry. Use this photo</sub></td>
 <td width="50%" valign="top"><a href="assets/clips/words3d.mp4"><img src="assets/clips/words3d.webp" alt="3D from words" width="100%"></a><br><b>3D from words</b><br><sub>Make a red desk lamp in 3D</sub></td>
 </tr>

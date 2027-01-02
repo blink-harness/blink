@@ -12,6 +12,12 @@ curl -fsSL https://raw.githubusercontent.com/blink-harness/blink/main/install.sh
 
 <br>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/learn-dark.svg"><img src="assets/learn.svg" alt="Fine-tune Blink locally as you go. It trains on the coding tasks you finish, on your Mac, with no GPU rig. Fully automatic, fully yours, and what it learns never leaves your computer." width="100%"></picture>
+
+<div align="center"><sub>On from the start, and the first round waits for your OK. It pauses when you come back, and new training stays only if it tests better. Private chats are never used. Switch it off in Settings, Memory.<br>Needs Apple Silicon, macOS 14, 16 GB memory and 9 GB free disk. The training tools are a 100 MB download and take about 480 MB on disk.</sub></div>
+
+<br>
+
 ## Watch it work
 
 <table>
@@ -58,9 +64,11 @@ curl -fsSL https://raw.githubusercontent.com/blink-harness/blink/main/install.sh
 
 ## Uncensor your model with one button
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/abliterate-dark.svg"><img src="assets/abliterate.svg" alt="Refusals before and after uncensoring" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/uncensor-dark.svg"><img src="assets/uncensor.svg" alt="Refusals before and after uncensoring" width="100%"></picture>
 
 Blink finds the direction that makes a model refuse ([Arditi et al., 2024](https://arxiv.org/abs/2406.11717)) and removes it with a rank 1 LoRA. It works on the GGUF itself, with no full weights and no new quantizing. The original file stays as it was.
+
+One Blink stays in your list, now marked **Uncensored**. **Back to normal** in Settings, Model undoes it.
 
 <br>
 
